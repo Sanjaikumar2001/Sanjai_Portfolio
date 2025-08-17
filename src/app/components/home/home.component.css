@@ -1,0 +1,217 @@
+/* Reset default margins and padding for the body */
+:host {
+  display: block;
+  background-color: #f8f9fa; /* Subtle background for contrast */
+}
+
+/* Override Bootstrap container to use full width with padding */
+.container {
+  width: 100% !important;
+  padding: 20px 30px 20px 30px !important;
+  margin: 0 !important;
+  max-width: 100% !important; /* Override Bootstrap's max-width */
+  box-sizing: border-box;
+}
+
+/* Ensure sections take full width within the container */
+section {
+  width: 100%;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Adjust row and column layouts to prevent extra spacing */
+.row {
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+}
+
+/* Base column padding is now handled by the card */
+.col-md-4 {
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+}
+
+/* Adjust headings and other elements to fit the new layout */
+h1, h2, h5, p, .small-text {
+  margin-left: 0;
+  margin-right: 0;
+}
+
+/* Headings */
+h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #0A3D62;
+  margin-bottom: 0.75rem;
+}
+
+h2 {
+  font-size: 1.75rem;
+  font-weight: 600;
+  color: #0A3D62;
+  margin-bottom: 1.5rem;
+  border-left: 5px solid #0A3D62;
+  padding-left: 1rem;
+}
+
+/* Paragraphs */
+p {
+  font-size: 1rem;
+  color: #2C3E50;
+  line-height: 1.6;
+  margin-bottom: 1rem;
+}
+
+/* Smaller text */
+.small-text {
+  font-size: 0.875rem;
+  color: #7F8C8D;
+  margin-bottom: 0.5rem;
+}
+
+/* Links */
+a.text-decoration-none {
+  text-decoration: none;
+  color: inherit;
+  transition: color 0.3s ease;
+}
+
+a.text-decoration-none:hover {
+  color: #3C91E6;
+  text-decoration: none;
+}
+
+/* Buttons */
+.btn {
+  background-color: #0A3D62;
+  color: white;
+  border: none;
+  padding: 0.75rem 1.75rem;
+  font-weight: 600;
+  border-radius: 0.375rem;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.3s ease;
+  cursor: pointer;
+  user-select: none;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.btn:hover {
+  background-color: #3C91E6;
+  transform: translateY(-4px);
+  box-shadow: 0 10px 20px rgba(60, 145, 230, 0.25);
+  color: white;
+}
+
+.btn-outline-primary {
+  background-color: transparent;
+  color: #0A3D62;
+  border: 2px solid #0A3D62;
+  font-weight: 600;
+}
+
+.btn-outline-primary:hover {
+  background-color: #0A3D62;
+  color: white;
+  transform: translateY(-4px);
+  box-shadow: 0 10px 20px rgba(10, 61, 98, 0.2);
+  border-color: #0A3D62;
+  text-decoration: none;
+}
+
+/* Skill Card Styling */
+.skill-card {
+  background: #f9fbfc;
+  border-radius: 0.75rem;
+  padding: 1.75rem;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.08);
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  /* Additions for 3D effect */
+  transform-style: preserve-3d;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.skill-card h5 {
+  color: #0A3D62;
+  letter-spacing: 0.04em;
+  margin-bottom: 1rem;
+  user-select: none;
+}
+
+/* Badge Styling */
+.badge {
+  background-color: #e9ecef;
+  color: #2C3E50;
+  font-weight: 500;
+  padding: 0.5em 1rem;
+  border-radius: 9999px;
+  user-select: none;
+  transition: all 0.3s ease;
+  display: inline-block;
+  cursor: default;
+  border: 1px solid transparent;
+}
+
+.badge:hover {
+  background-color: #0A3D62 !important;
+  box-shadow: 0 6px 10px rgba(10, 61, 98, 0.2);
+  color: white;
+  border-color: #3C91E6;
+  transform: translateY(-2px);
+}
+
+/* ================================================= */
+/* NEW: Interactive Styling                          */
+/* ================================================= */
+
+/* --- 1. On-Scroll Fade-In Animation --- */
+.fade-in-on-scroll {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+}
+
+.fade-in-on-scroll.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* --- 2. 3D Tilt Effect Styling --- */
+.perspective-container {
+  perspective: 1000px;
+}
+
+/* The hover effect is now handled by JS, but we keep the shadow part */
+.skill-card:hover {
+  box-shadow: 0 12px 25px rgba(10, 61, 98, 0.15);
+}
+
+/* Make card contents pop out in 3D space */
+.skill-card > * {
+  transform: translateZ(20px);
+}
+
+/* --- 3. Copy to Clipboard Button --- */
+.btn-copy {
+  background: none;
+  border: none;
+  color: #7F8C8D;
+  cursor: pointer;
+  padding: 0 5px;
+  font-size: 0.9em;
+  position: relative;
+  top: -1px;
+  transition: color 0.2s ease;
+}
+
+.btn-copy:hover {
+  color: #0A3D62;
+}
+
+.btn-copy .fa-check {
+  color: #27ae60;
+}

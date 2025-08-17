@@ -1,0 +1,111 @@
+/* Container */
+.timeline-container {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 0 24px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #34495e;
+}
+
+/* Title */
+.timeline-title {
+  font-size: 2.8rem;
+  font-weight: 700;
+  color: #0A3D62;
+  margin-bottom: 32px;
+  letter-spacing: 0.05em;
+  text-align: center;
+  position: relative;
+  text-transform: uppercase;
+}
+
+/* Timeline wrapper (no center line) */
+.timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 36px;
+}
+
+/* Timeline items (cards) */
+.timeline-item {
+  background: #f9fbfc;
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.08);
+  padding: 24px 32px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.timeline-item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 25px rgba(60, 145, 230, 0.15);
+}
+
+/* Company & location */
+.company-name {
+  color: #0A3D62;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.location-duration {
+  color: #7F8C8D;
+  font-style: italic;
+  margin-bottom: 1rem;
+}
+
+/* Project inside timeline */
+.project-card {
+  background: #fff;
+  padding: 16px 20px;
+  border-radius: 10px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.06);
+  margin-bottom: 1rem;
+}
+
+.project-name {
+  color: #0A3D62;
+  font-weight: 600;
+}
+
+.text-secondary {
+  color: #7F8C8D !important;
+}
+
+/* Bullet points inside project */
+.project-card ul {
+  list-style: none;
+  padding-left: 0;
+  margin: 0;
+}
+
+.project-card ul li {
+  position: relative;
+  padding-left: 28px;
+  margin-bottom: 0.6rem;
+  color: #2C3E50;
+  line-height: 1.5;
+}
+
+.project-card ul li::before {
+  content: "✔";
+  position: absolute;
+  left: 0;
+  top: 0;
+  color: #3C91E6;
+  font-size: 1rem;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .timeline-container {
+    padding: 0 16px;
+  }
+
+  .timeline-title {
+    font-size: 2rem;
+  }
+
+  .company-name {
+    font-size: 1.2rem;
+  }
+}

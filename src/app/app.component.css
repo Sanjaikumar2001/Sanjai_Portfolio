@@ -1,0 +1,28 @@
+.container {
+  max-width: 1140px !important; /* keeps content nicely centered while using full-width hero */
+}
+
+.hero-wrap {
+  display: grid;
+  place-items: center;
+  margin-bottom: 2rem;
+}
+
+.hero-actions a {
+  min-width: 220px;
+}
+
+.skill-col {
+  padding: 12px 14px !important;
+}
+
+.divider-soft {
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(10,61,98,0.18), transparent);
+  margin: 20px 0 8px 0;
+}
+
+/* On very small screens tighten spacing */
+@media (max-width: 480px) {
+  .hero-actions a { min-width: 100%; }
+}

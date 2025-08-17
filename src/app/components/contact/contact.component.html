@@ -1,0 +1,85 @@
+<div class="contact-section container py-5">
+    <h1 class="contact-title">Contact Me</h1>
+
+  <!-- Contact Info Card -->
+  <div class="card shadow-sm mb-5 border-0">
+    <div class="card-body text-center">
+      <h5 class="card-title text-secondary mb-3">Let’s Connect!</h5>
+      <p class="card-text text-muted mb-4">
+        Feel free to reach out for collaborations or opportunities.
+      </p>
+      <div class="d-flex justify-content-center gap-4 fs-5 text-primary">
+        <a href="mailto:sanjaikumar517@gmail.com" class="text-decoration-none" title="Email">
+          <i class="bi bi-envelope-fill"></i>
+        </a>
+        <a href="tel:+919677565064" class="text-decoration-none" title="Phone">
+          <i class="bi bi-telephone-fill"></i>
+        </a>
+        <a href="https://linkedin.com/in/sanjai-kumar-68390511b/" target="_blank" class="text-decoration-none" title="LinkedIn">
+          <i class="bi bi-linkedin"></i>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Contact Form Card -->
+  <div class="card shadow-sm border-0">
+    <div class="card-body">
+      <form (ngSubmit)="onSubmit()" #contactForm="ngForm" novalidate>
+        <div class="mb-4">
+          <label for="name" class="form-label fw-semibold">Name</label>
+          <input
+            type="text"
+            id="name"
+            name="name"
+            class="form-control form-control-lg rounded-pill"
+            required
+            [(ngModel)]="contact.name"
+            #name="ngModel"
+            [ngClass]="{'is-invalid': name.invalid && name.touched}"
+          />
+          <div class="invalid-feedback">Please enter your name.</div>
+        </div>
+
+        <div class="mb-4">
+          <label for="email" class="form-label fw-semibold">Email</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            class="form-control form-control-lg rounded-pill"
+            required
+            email
+            [(ngModel)]="contact.email"
+            #email="ngModel"
+            [ngClass]="{'is-invalid': email.invalid && email.touched}"
+          />
+          <div class="invalid-feedback">Please enter a valid email.</div>
+        </div>
+
+        <div class="mb-4">
+          <label for="message" class="form-label fw-semibold">Message</label>
+          <textarea
+            id="message"
+            name="message"
+            rows="5"
+            class="form-control rounded-3"
+            required
+            [(ngModel)]="contact.message"
+            #message="ngModel"
+            [ngClass]="{'is-invalid': message.invalid && message.touched}"
+          ></textarea>
+          <div class="invalid-feedback">Message cannot be empty.</div>
+        </div>
+
+        <button
+          type="submit"
+          class="btn btn-primary btn-lg w-100 rounded-pill"
+          [disabled]="contactForm.invalid"
+        >
+          Send Message
+        </button>
+      </form>
+    </div>
+  </div>
+</div>

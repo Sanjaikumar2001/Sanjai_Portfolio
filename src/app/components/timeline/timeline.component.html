@@ -1,0 +1,20 @@
+<div class="timeline-container">
+  <h1 class="timeline-title">Experience Timeline</h1>
+
+  <div class="timeline">
+    <div *ngFor="let exp of experiences; let i = index" class="timeline-item">
+      <div class="timeline-content">
+        <h3 class="company-name">{{ exp.company }}</h3>
+        <p class="location-duration">{{ exp.location }} | {{ exp.duration }}</p>
+
+        <div *ngFor="let proj of exp.projects" class="project-card">
+          <h5 class="project-name">{{ proj.name }}</h5>
+          <small class="text-secondary fst-italic">{{ proj.period }}</small>
+          <ul>
+            <li *ngFor="let point of proj.highlights">{{ point }}</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

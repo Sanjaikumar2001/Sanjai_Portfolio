@@ -1,0 +1,43 @@
+<!-- <div class="projects-container">
+
+  <h1 class="projects-title">Projects</h1>
+
+  <section *ngFor="let project of projects" class="project-card">
+    <div class="project-header">
+      <h3 class="project-name">{{ project.name }}</h3>
+      <span class="project-duration">{{ project.duration }}</span>
+    </div>
+    <p class="project-description">{{ project.description }}</p>
+    <ul class="project-achievements">
+      <li *ngFor="let achievement of project.achievements">
+        <svg xmlns="http://www.w3.org/2000/svg" class="achievement-icon" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+        </svg>
+        {{ achievement }}
+      </li>
+    </ul>
+  </section>
+
+</div> -->
+
+<div class="projects-container">
+
+  <h1 class="projects-title fade-in-on-scroll">Projects</h1>
+
+  <section *ngFor="let project of projects" class="project-card tilt-card fade-in-on-scroll">
+    <div class="project-header">
+      <h3 class="project-name">{{ project.name }}</h3>
+      <span class="project-duration">{{ project.duration }}</span>
+    </div>
+    <p class="project-description">{{ project.description }}</p>
+    <ul class="project-achievements">
+      <li *ngFor="let achievement of project.achievements">
+        <svg xmlns="http://www.w3.org/2000/svg" class="achievement-icon" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+        </svg>
+        {{ achievement }}
+      </li>
+    </ul>
+  </section>
+
+</div>
